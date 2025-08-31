@@ -1,0 +1,13 @@
+[window]
+opacity = 0.8
+
+[selection]
+save_to_clipboard = true
+
+[keyboard]
+bindings = [{ key = "P", mods = "Control", action = "Paste"},
+{ key = "C", mods = "Control", action = "Copy"}]
+
+[general]
+import = [
+    "~/.config/alacritty/catppuccin-mocha.toml"]
